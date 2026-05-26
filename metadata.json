@@ -1,0 +1,6 @@
+{
+  "name": "Jewel Network Technical Whitepaper",
+  "description": "An interactive technical whitepaper dashboard and Q&A simulator for the Jewel Network (JWEL) Layer-1 ecosystem, featuring allocation graphs, vesting calculators, and an AI-powered technical expert co-pilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
